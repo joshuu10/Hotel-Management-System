@@ -1,0 +1,32 @@
+# Dependencies
+backend/vendor
+frontend/node_modules
+**/node_modules
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Build / cache
+backend/public/build
+backend/public/hot
+backend/public/storage
+backend/storage/*.key
+**/.phpunit.cache
+**/.phpunit.result.cache
+
+# IDE / OS
+.idea
+.vscode
+.fleet
+*.log
+.DS_Store
+Thumbs.db
+
+# Laravel / PHP
+Homestead.json
+Homestead.yaml
+auth.json
+backend/npm-debug.log
+backend/yarn-error.log
